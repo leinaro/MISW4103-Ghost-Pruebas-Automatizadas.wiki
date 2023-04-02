@@ -11,8 +11,7 @@ Código | Nombre | Descripción
 [HU007]() | Agregar tags al blog | Como usuario administrador quiero agregar tags a los post para poder identificarlos y filtrarlos.
 [HU008]() | Programar publicación | Como usuario administrador quiero programar la publicacion de un post para que este disponible en el sitio desde una fecha y hora determinada.
 [HU009]() | Despublicar post | Como usuario administrador quiero despublicar un post para que ya no este disponible a otros usuarios.
-[HU010]() | Cambiar tema | Como usuario administrador quiero cambiar el tema del sitio para personalizarlo a mi gusto.
-
+[HU010]() | Agregar staff| Como usuario administrador quiero agregar miembros a mi sitio para que puedan agregar post en mi sitio segun el rol.
 
 ## Otras funcionalidades
 
@@ -20,7 +19,7 @@ Código | Nombre | Descripción
 -- | -- | -- 
 [HU011]() | Modo nocturno | Como usuario administrador quiero cambiar la visualización de mi sitio entre modo nocturno y diurno para facilitar la administración del sistema.
 [HU012]() | Explorar blogs | Como usuario administrador quiero explorar los diferentes blogs publicos en otros sitios de ghost.
-[HU013]() | Agregar miembros | Como usuario administrador quiero agregar miembros a mi sitio para que puedan agregar post en mi sitio.
+
 [HU014]() | Buscar post | Como usuario lector quiero buscar post por palabras claves para encontrar post específicos.
 [HU015]() | Iniciar sesión | Como usuario lector quiero poder iniciar sesión en un sitio de ghost para poder ver mis subscripciones.
 [HU016]() | Registrar usuario | Como usuario lector quiero poder registrarme en un sitio de ghost para poder ver mis subscripciones.
