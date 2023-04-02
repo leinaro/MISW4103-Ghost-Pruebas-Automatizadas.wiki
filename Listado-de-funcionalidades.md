@@ -3,7 +3,7 @@
 Código | Nombre | Descripción
 -- | -- | -- 
 [HU001]() | Crear draft post| Como usuario administrador quiero crear un post en borrador (Draft) para agregarlo posteriormente en mi sitio.
-[HU002]() | Crear post | Como usuario administrador quiero crear un post para agregarlo a mi sitio de ghost.
+[HU002]() | Publicar post | Como usuario administrador quiero crear un post para agregarlo a mi sitio de ghost.
 [HU003]() | Editar post | Como usuario administrador quiero editar un post para actualizarlo o corregirlo.
 [HU004]() | Eliminar post | Como usuario administrador quiero eliminar un post para actualizar y organizar los post en el sitio.
 [HU005]() | Listar post | Como usuario administrador quiero listar todos los post de mi sitio para revisar y administrar los post del sitio.
