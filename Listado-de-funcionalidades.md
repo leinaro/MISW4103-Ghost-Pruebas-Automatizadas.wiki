@@ -14,7 +14,10 @@ Código | Nombre | Descripción
 [HU010]() | Cambiar tema | Como usuario administrador quiero cambiar el tema del sitio para personalizarlo a mi gusto.
 
 
-Otras funcionalidades
+## Otras funcionalidades
+
+Código | Nombre | Descripción
+-- | -- | -- 
 [HU011]() | Modo nocturno | Como usuario administrador quiero cambiar la visualización de mi sitio entre modo nocturno y diurno para facilitar la administración del sistema.
 [HU012]() | Explorar blogs | Como usuario administrador quiero explorar los diferentes blogs publicos en otros sitios de ghost.
 [HU013]() | Agregar miembros | Como usuario administrador quiero agregar miembros a mi sitio para que puedan agregar post en mi sitio.
@@ -22,4 +25,6 @@ Otras funcionalidades
 [HU015]() | Iniciar sesión | Como usuario lector quiero poder iniciar sesión en un sitio de ghost para poder ver mis subscripciones.
 [HU016]() | Registrar usuario | Como usuario lector quiero poder registrarme en un sitio de ghost para poder ver mis subscripciones.
 [HU017]() | Subscribirme al sitio | Como usuario lector quiero subscribirme al sitio para para recibir actualizaciones del sitio.
+[HU018]() | Crear cuenta en ghost| Como usuario administrador quiero crear una cuenta en ghost para compartir posts en un sitio web.
+
 
