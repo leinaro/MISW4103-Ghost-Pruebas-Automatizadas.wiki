@@ -2,9 +2,24 @@
 
 Código | Nombre | Descripción
 -- | -- | -- 
-[HU001]() | Registrar pagina | Como usuario quiero crear una pagina para compartir posts en un blog.
-[HU002]() | Crear post | Como usuario quiero crear un post para agregarlo a mi blog.
-[HU002]() | Crear post | Como usuario quiero crear un post para agregarlo a mi blog.
-[HU002]() | Crear post | Como usuario quiero crear un post para agregarlo a mi blog.
+[HU001]() | Crear cuenta en ghost| Como usuario administrador quiero crear una cuenta en ghost para compartir posts en un sitio web.
+[HU002]() | Crear post | Como usuario administrador quiero crear un post para agregarlo a mi sitio de ghost.
+[HU003]() | Editar post | Como usuario administrador quiero editar un post para actualizarlo o corregirlo.
+[HU004]() | Eliminar post | Como usuario administrador quiero eliminar un post para actualizar y organizar los post en el sitio.
+[HU005]() | Listar post | Como usuario administrador quiero listar todos los post de mi sitio para revisar y administrar los post del sitio.
+[HU006]() | Filtrar post | Como usuario administrador quiero filtrar post por diferentes categorias para revisar y administrar los post facilmente.
+[HU007]() | Agregar tags al blog | Como usuario administrador quiero agregar tags a los post para poder identificarlos y filtrarlos.
+[HU008]() | Programar publicación | Como usuario administrador quiero programar la publicacion de un post para que este disponible en el sitio desde una fecha y hora determinada.
+[HU009]() | Despublicar post | Como usuario administrador quiero despublicar un post para que ya no este disponible a otros usuarios.
+[HU010]() | Cambiar tema | Como usuario administrador quiero cambiar el tema del sitio para personalizarlo a mi gusto.
 
+
+Otras funcionalidades
+[HU011]() | Modo nocturno | Como usuario administrador quiero cambiar la visualización de mi sitio entre modo nocturno y diurno para facilitar la administración del sistema.
+[HU012]() | Explorar blogs | Como usuario administrador quiero explorar los diferentes blogs publicos en otros sitios de ghost.
+[HU013]() | Agregar miembros | Como usuario administrador quiero agregar miembros a mi sitio para que puedan agregar post en mi sitio.
+[HU014]() | Buscar post | Como usuario lector quiero buscar post por palabras claves para encontrar post específicos.
+[HU015]() | Iniciar sesión | Como usuario lector quiero poder iniciar sesión en un sitio de ghost para poder ver mis subscripciones.
+[HU016]() | Registrar usuario | Como usuario lector quiero poder registrarme en un sitio de ghost para poder ver mis subscripciones.
+[HU017]() | Subscribirme al sitio | Como usuario lector quiero subscribirme al sitio para para recibir actualizaciones del sitio.
 
