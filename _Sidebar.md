@@ -5,3 +5,5 @@
 * [Inventario Pruebas Exploratorias](https://docs.google.com/spreadsheets/d/14TaXg9jwKvEzIyTsfoHWyIB15AWlN5W8/edit?usp=share_link&ouid=108049313333092486460&rtpof=true&sd=true)
 * [Evidencias Pruebas Exploratorias](https://drive.google.com/drive/folders/13Ebg7KRu3sG425T2ynXtfedXvbrOG5jJ?usp=share_link)
 * [Modelo de GUI del sistema](https://drive.google.com/drive/folders/13Ebg7KRu3sG425T2ynXtfedXvbrOG5jJ?usp=share_link)
+* [rEPORTE](https://drive.google.com/drive/folders/13Ebg7KRu3sG425T2ynXtfedXvbrOG5jJ?usp=share_link)
+
