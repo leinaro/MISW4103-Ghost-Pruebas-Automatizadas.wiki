@@ -1,4 +1,5 @@
-##Reporte.
+## Reporte
+
 Ghost es una aplicación de publicaciones que permite a los usuarios crear y enviar correos electrónicos a su lista de suscriptores y crear contenido para interactuar con los lectores. Para garantizar la calidad de la aplicación y su correcto funcionamiento, se realizaron pruebas exploratorias para identificar posibles problemas y errores.
 
 En primer lugar, se realizó una revisión de las principales funcionalidades de la aplicación para determinar los aspectos más críticos que debían ser probados. Se identificaron varias áreas clave, como la creación y edición de publicaciones, la gestión de suscriptores y la funcionalidad de gestión de páginas, adicionalmente se revisó el código fuente para crear un modelo de clases.
