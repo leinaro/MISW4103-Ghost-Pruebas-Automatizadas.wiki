@@ -2,3 +2,4 @@
 ### Mapa Conceptual
 * [Listado de funcionalidades](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Listado-de-funcionalidades)
 * [Diagrama de dominio](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Modelo-de-dominio)
+* [Inventario Pruebas Exploratorias](https://docs.google.com/spreadsheets/d/14TaXg9jwKvEzIyTsfoHWyIB15AWlN5W8/edit?usp=share_link&ouid=108049313333092486460&rtpof=true&sd=true)
