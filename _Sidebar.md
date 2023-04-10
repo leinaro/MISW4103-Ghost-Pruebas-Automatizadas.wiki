@@ -7,4 +7,5 @@
 * [incidencias detectadas](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/issues)
 * [Modelo de GUI del sistema](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Modelo-GUI)
 * [Reporte](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Reporte)
+* [Trabajo en grupo - Semana 2](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Trabajo-en-grupo---Semana-2)
 
