@@ -1,1 +1,35 @@
-Instalacion de ghost con Docker
+# Instalacion de ghost con Docker
+
+## primero se debe descargar la imagen de ghost con la version 3.41
+`docker pull ghost:3.41`
+
+## luego se debe ejecutar el contenedor exponiendo el la url y el puerto
+
+`docker run -d --name some-ghost -e NODE_ENV=development -e url=http://localhost:3001 -p 3001:2368 ghost:3.41`
+
+## se iniciará el contenedor
+
+![image](https://user-images.githubusercontent.com/123895702/236717622-b20973a0-fe9e-4f27-a58f-ed0c967f200d.png)
+
+## se debe acceder a la siguiente Url
+`http://localhost:3001/ghost/#/site`
+
+## se presiona create your account
+![image](https://user-images.githubusercontent.com/123895702/236718008-e8041032-ac5c-4520-9ae9-eab553dffda6.png)
+
+
+## se debe usar las siguientes credenciales.
+`Email address : test@test.com`
+`Password :  Test123456!`
+
+![image](https://user-images.githubusercontent.com/123895702/236718287-fdd31213-4c02-44f4-8913-434d08179419.png)
+
+
+## seleccionar  
+![image](https://user-images.githubusercontent.com/123895702/236718553-bef694e7-8176-47bf-9d00-47d0fac2b861.png)
+
+## y listo.
+
+![image](https://user-images.githubusercontent.com/123895702/236718680-486caf13-63d7-4005-b6e7-817b7c7782fe.png)
+
+
