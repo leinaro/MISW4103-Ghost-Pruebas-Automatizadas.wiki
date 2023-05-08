@@ -1,4 +1,4 @@
-# Ventajas y desventajas - [Kraken](https://thesoftwaredesignlab.github.io/Kraken/#kraken-steps )
+# Ventajas y desventajas
 ## Ventajas
 * Soporte Cross-browser: Playwright tiene soporte de scenarios para multi-tab, multi-user, y iframes a travez de varios exploradores .
 * Open-source: Playwright es una aplicación de código abierto, esto con lleva a varias ventajas.
