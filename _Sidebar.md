@@ -10,5 +10,5 @@
 * [Trabajo en grupo - Semana 2](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Trabajo-en-grupo---Semana-2)
 
 ## Semana 5
-* [Kraken - Ventajas y desventajas] (https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Kraken---Ventajas-y-desventajas)
+* [Kraken - Ventajas y desventajas](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Kraken---Ventajas-y-desventajas)
 
