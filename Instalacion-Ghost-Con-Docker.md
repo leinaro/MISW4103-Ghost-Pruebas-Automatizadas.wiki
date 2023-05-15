@@ -61,6 +61,13 @@
 ## Se agregan los datos de la cuenta principal
 ![image](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/assets/123895702/b6a1fbf7-8ef3-423b-afbc-24376bce9784)
 
+## se accede al dashboard
+
+http://localhost:3002/ghost/#/dashboard
+
+## Y listo
+
+![image](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/assets/123895702/291eb259-677e-4ce3-b0a6-50887bd4ce5a)
 
 
 
