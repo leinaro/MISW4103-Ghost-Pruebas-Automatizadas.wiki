@@ -20,8 +20,10 @@
 
 
 ## se debe usar las siguientes credenciales.
-`Email address : test@test.com`
-`Password :  Test123456!`
+|credencial|valor|
+|-|-|
+|Email address|test@test.com|
+|Password |Test123456!|
 
 ![image](https://user-images.githubusercontent.com/123895702/236718287-fdd31213-4c02-44f4-8913-434d08179419.png)
 
@@ -51,8 +53,10 @@
 `http://localhost:3002/ghost/#/site`
 
 ## se debe usar las siguientes credenciales.
-`Email address : test@test.com`
-`Password :  Test123456!`
+|credencial|valor|
+|-|-|
+|Email address|test@test.com|
+|Password |Test123456!|
 
 ## Se agregan los datos de la cuenta principal
 ![image](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/assets/123895702/b6a1fbf7-8ef3-423b-afbc-24376bce9784)
