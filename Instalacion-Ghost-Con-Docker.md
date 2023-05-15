@@ -36,5 +36,10 @@
 
 # Ghost 4.44
 
+## primero se debe descargar la imagen de ghost con la version 4.44
+`docker pull ghost:4.44.0`
 
+## luego se debe ejecutar el contenedor exponiendo el la url y el puerto
+
+`docker run -d -e url=http://localhost:3002 -p 3002:2368 --name ghost_4.44.0 ghost:4.44.0`
 
