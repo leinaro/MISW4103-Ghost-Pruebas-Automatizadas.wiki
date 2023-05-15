@@ -1,5 +1,6 @@
 # Instalacion de ghost con Docker
 
+#Ghost 3.41
 ## primero se debe descargar la imagen de ghost con la version 3.41
 `docker pull ghost:3.41`
 
@@ -31,5 +32,9 @@
 ## y listo.
 
 ![image](https://user-images.githubusercontent.com/123895702/236718680-486caf13-63d7-4005-b6e7-817b7c7782fe.png)
+
+
+#Ghost 4.44
+
 
 
