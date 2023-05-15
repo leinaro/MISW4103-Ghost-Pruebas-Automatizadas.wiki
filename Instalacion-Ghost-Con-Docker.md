@@ -43,3 +43,22 @@
 
 `docker run -d -e url=http://localhost:3002 -p 3002:2368 --name ghost_4.44.0 ghost:4.44.0`
 
+## se iniciará el contenedor
+
+![image](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/assets/123895702/d989e901-8cca-406e-a709-f4737b9b44b9)
+
+## se debe acceder a la siguiente Url
+`http://localhost:3002/ghost/#/site`
+
+## se debe usar las siguientes credenciales.
+`Email address : test@test.com`
+`Password :  Test123456!`
+
+## Se agregan los datos de la cuenta principal
+![image](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/assets/123895702/b6a1fbf7-8ef3-423b-afbc-24376bce9784)
+
+
+
+
+
+
