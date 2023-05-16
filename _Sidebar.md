@@ -13,3 +13,6 @@
 * [Kraken - Ventajas y desventajas](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Kraken---Ventajas-y-desventajas)
 * [Playwrite - Ventajas y desventajas](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Playwright-Ventajas-y-Desventajas)
 * [Instalacion ghost-Docker](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Instalacion-Ghost-Con-Docker)
+
+## Semana 7 
+* [Escenarios de validación de datos](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Escenarios-de-prueba-de-validaci%C3%B3n-de-datos)
