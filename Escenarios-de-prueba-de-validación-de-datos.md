@@ -8,8 +8,8 @@ Los primeros 20 escenarios positivos realizados en kraken, kraken tiene un gener
 
 ## Escenarios
 
-| escenario     | caso de pruaba       | estrategia |
-| ------------- | -------------------- |--------|
+| escenario     | caso de pruaba       | estrategias |
+| ------------- | -------------------- |-------------|
 |1. Crear Post ||
 | crear post y publicarlo |- Iniciar sesion, hacer click en el boton new post de la barra lateral, agregar titulo, agregar contenido lorem ipsum, hacer click en publicar, hacer click en publicar sin modificar opciones. Navegar a la lista publicados (http://localhost:3001/ghost/#/posts?type=published), y validar que el nuevo post se creo. |faker, caso positivo|
 | crear post en draft |- Iniciar sesión, hacer click en el boton new post de la barra lateral, agregar titulo, agregar contenido lorem ipsum, sin hacer click en publicar navegar (http://localhost:3001/ghost/#/posts?type=draft), y validar que se creo el borrador. |faker, caso positivo|
@@ -26,7 +26,7 @@ Los primeros 20 escenarios positivos realizados en kraken, kraken tiene un gener
 |cambiar titulo y contenido de un post|- Iniciar sesión, crear post con nombre y una descripción, publicar post, verificar que el post se creará, entrar en el post creado, editar Post, cambiarle el título y la descripción, publicar post, navegar a post publicados, encontrar el post que se modificó, entrar  el post modificado, confirmar que los cambios se realizaron.|faker, caso positivo|
 |editar post cambiar atributos|- Iniciar sesión, ir a la pestaña de post, crear post con nombre y una descripción, publicar post, verificar que el post se creará, entrar en el post creado, editar Post, cambiarle el título y la descripción, publicar post, navegar a post publicados, encontrar el post que se modificó, entrar  el post modificado, confirmar que los cambios se realizaron.|faker, caso positivo|
 |editar post en draft |- Iniciar sesión, ir a la pestaña de post, crear post con nombre y una descripción, publicar post, verificar que el post se creará, entrar en el post creado, editar Post, eliminar la descripción actualizar post, navegar a drafts de los post, encontrar el post que se modificó, entrar el el post modificado, confirmar que los cambios se realizaron.|faker, caso positivo|
-|editar post Schedule |- Iniciar sesión, ir a la pestaña de post, crear post con nombre y una descripción, guardar como schedule, verificar que el post se creará, navegar a shceduled posts , entrar en el post creado, editar post, guardar, calidar cambios en la lista de schedule|
+|editar post Schedule |- Iniciar sesión, ir a la pestaña de post, crear post con nombre y una descripción, guardar como schedule, verificar que el post se creará, navegar a shceduled posts , entrar en el post creado, editar post, guardar, calidar cambios en la lista de schedule|faker, caso positivo|
 |4. Agregar Usuario|||
 |agregar staff|- Iniciar sesión, ir a la pestaña staff, click invite staff agregar un correo y por último dar click en invitar, navegar a staff y verificar que se haya agregado correctamente. | faker, caso positivo |
 |validar ventana envio correo |- Iniciar sesión, ir a la pestaña miembros, click nuevo miembro completar los campos y agregar un email, click en crear usuario, verificar aparición de ventana avisando del envío del correo de confirmación.||
