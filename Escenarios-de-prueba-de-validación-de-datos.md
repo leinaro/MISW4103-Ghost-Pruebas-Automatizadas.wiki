@@ -2,10 +2,15 @@
 
 ## Estrategias
 
-### Pool de datos - Kraken
+### Pool de datos genérico en linea aleatoria - 20 escenarios en Kraken
 
-Los primeros 20 escenarios positivos realizados en kraken, kraken tiene un generador de datos aleatorias basado en faker.js, faker es un data pool genérico y online que tiene datos organizados por categorías como nombres, correos y textos entre otros.  
+Se realizaron 20 escenarios positivos en kraken, kraken tiene un generador de datos aleatorias basado en faker.js, faker es un data pool genérico y online que tiene datos organizados por categorías como nombres, correos y textos entre otros.  
 
+### Pool de datos genérico en linea seudo aleatoria - 20 escenarios en Kraken
+
+Se ajustaron 20 escenarios para usar mockaroo, Mockaroo es un generador de datos seudo aleatorio
+
+### Pool de datos 
 ## Escenarios
 
 | escenario     | caso de pruaba       | estrategias |
