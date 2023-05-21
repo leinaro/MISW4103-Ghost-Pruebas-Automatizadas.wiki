@@ -34,3 +34,8 @@ Para las nuevas pruebas se hicieron 30 escenarios aleatorios con la herramienta 
 ## Escenarios
 
 Los escenarios implementados se encuentran definidos en el readme de este repositorio, https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas#casos-de-prueba
+
+## Issues
+
+Se reportaron 15 issues nuevos durante las pruebas de generacion de datos.
+https://github.com/miso-alejosaur/e2e-testing/issues
