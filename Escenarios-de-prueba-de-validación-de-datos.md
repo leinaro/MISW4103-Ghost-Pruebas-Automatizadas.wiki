@@ -10,7 +10,7 @@ Se realizaron 20 escenarios en kraken, utilizando faker.js, faker es un data poo
 
 Se crearon 20 escenarios para usar mockaroo, Mockaroo es un generador de datos seudo aleatorio, genera datos basados en un esquema o modelo [articles-schema](https://mockaroo.com/schemas/530743). Se implementó una liberia de mockaroo [mockaroo-node](https://github.com/mockaroo/mockaroo-node) en el archivo steps.js, que facilita la la consulta y generación de datos. Los escenarios con mockaroo se encuentran en el folder del repositorio `/kraken/3.41/features/scenarios/mockaroo`.
 
-### Pool de datos a priori - 20 escenarios en Kraken - 20 escenarios en Playwrite
+### Pool de datos a priori - 20 escenarios en Kraken
 
 Se crearon 20 escenarios para usar un json local `/kraken/3.41/articles-apriori.json`, los datos se generaron de antemano para realizar las pruebas. Los escenarios apriori se encuentran en el folder del repositorio `/kraken/3.41/features/scenarios/apriori`.
 
