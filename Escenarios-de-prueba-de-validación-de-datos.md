@@ -14,7 +14,7 @@ Se crearon 20 escenarios para usar mockaroo, Mockaroo es un generador de datos s
 
 Se crearon 20 escenarios para usar un json local `/kraken/3.41/articles-apriori.json`, los datos se generaron de antemano para realizar las pruebas. Los escenarios apriori se encuentran en el folder del repositorio `/kraken/3.41/features/scenarios/apriori`.
 la forma de ejecutar estos features es la misma para todos los features de kraken, se debe sacar uno de los features hasta la carpeta **3.41\features**
-y posteriormente ejecutar el comando npx **kraken-node run**
+y posteriormente ejecutar el comando **npx kraken-node run**
 
 ### Pool de datos genérico en linea aleatoria - 20 escenarios en Playwrite
 
