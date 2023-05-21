@@ -1,6 +1,9 @@
 # Escenarios y estrategias de prueba 
 
 ## Estrategias de prueba
+Para esta actividad en la version 3.41 de kraken se crearon 3 carpetas dentro de scenarios como se muestra a continuación.
+
+![image](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/assets/123895702/6d9ae269-834e-496e-90af-c28de9d4fdbb)
 
 ### Pool de datos genérico en linea aleatoria - 20 escenarios en Kraken
 
