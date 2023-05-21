@@ -19,9 +19,9 @@ Se crearon 20 escenarios para usar un json local `/kraken/3.41/articles-apriori.
 la forma de ejecutar estos features es la misma para todos los features de kraken, se debe sacar uno de los features hasta la carpeta **3.41\features**
 y posteriormente ejecutar el comando **npx kraken-node run**
 
-### Pool de datos genérico en linea aleatoria - 20 escenarios en Playwrite
+### Datos online generación aleatoria - 30 escenarios en Playwrite
 
-// TODO
+Para las nuevas pruebas se hicieron 30 escenarios aleatorios con la herramienta de playwright, estos nuevos escenarios se pueden ver en Post must be created.feature, Post draft must be created.feature, y Probar Login.feature, cabe aclarar que se nos dijo que casos como la prueba del login era valido para hacer estos casos, la forma de ejecución de estos escenarios como el resto, son npm test dentro de la carpeta de playwright.
 
 ### Pool de datos genérico en linea seudo aleatoria - 20 escenarios en Playwrite
 
