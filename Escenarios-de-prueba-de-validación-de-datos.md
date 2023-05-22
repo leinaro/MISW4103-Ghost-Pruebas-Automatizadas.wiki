@@ -41,4 +41,4 @@ Los escenarios implementados se encuentran definidos en el readme de este reposi
 ## Issues
 
 Se reportaron 15 issues nuevos durante las pruebas de generacion de datos.
-https://github.com/miso-alejosaur/e2e-testing/issues
+https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/issues
