@@ -21,7 +21,7 @@ y posteriormente ejecutar el comando **npx kraken-node run**
 
 ### Datos online generación aleatoria y apriori - 60 escenarios en Playwrite
 
-Para las nuevas pruebas se hicieron 30 escenarios aleatorios con la herramienta de playwright, estos nuevos escenarios se pueden ver en Post must be created.feature, Post draft must be created.feature, y Probar Login.feature,etc. Cabe aclarar que se nos dijo que casos como la prueba del login era valido para hacer estos casos, la forma de ejecución de estos escenarios como el resto, son npm test dentro de la carpeta de playwright.
+Para las nuevas pruebas se hicieron 30 escenarios aleatorios con la herramienta de playwright, estos nuevos escenarios se pueden ver en Post must be created.feature, Post draft must be created.feature, y Probar Login.feature,etc. Cabe aclarar que se nos dijo que casos como la prueba del login era valido para hacer estos casos, la forma de ejecución de estos escenarios como el resto, son npm test dentro de la carpeta de playwright.La generación aleatoria y a fue implementada para la generación de nombres, descripciones y títulos.
 .features donde están las pruebas:
 ![imagen](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/assets/63005873/d9d79b45-269f-4212-a31c-195770597097)
 
