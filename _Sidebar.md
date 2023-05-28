@@ -16,3 +16,6 @@
 
 ## Semana 7 
 * [Escenarios de generación de datos](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Escenarios-de-prueba-de-validaci%C3%B3n-de-datos)
+
+## Semana 8
+* [Entrega final](https://github.com/leinaro/MISW4103-Ghost-Pruebas-Automatizadas/wiki/Entrega-final-Semana-8)
